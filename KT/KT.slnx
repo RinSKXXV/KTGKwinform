@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="FormChinh/QLTK.GUI.csproj" />
+  <Project Path="QLTK.BLL/QLTK.BLL.csproj" />
+  <Project Path="QLTK.DAL/QLTK.DAL.csproj" />
+</Solution>
